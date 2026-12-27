@@ -1,0 +1,22 @@
+# Core data & math
+numpy>=1.24,<2.1
+pandas>=2.0,<2.4
+
+# Market data download
+yfinance>=0.2.40
+
+# Econometrics, GARCH & statistical tests
+arch>=6.2
+statsmodels>=0.14
+scipy>=1.10,<1.14
+
+# Visualization
+matplotlib>=3.7
+seaborn>=0.12
+
+# Optional ML benchmark (Phase 7)
+scikit-learn>=1.3
+
+# Interactive notebooks
+jupyter>=1.0
+ipykernel>=6.25

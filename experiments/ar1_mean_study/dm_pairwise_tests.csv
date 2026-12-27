@@ -1,0 +1,13 @@
+Family,Loss,Mean Δ(AR1 - Const),DM Stat,p-value,Verdict (5%)
+"GARCH(1,1) [skewt]",QLIKE (e^2),0.00253,2.469,0.0136,Const Better (p<0.05)
+"GARCH(1,1) [skewt]",QLIKE (Parkinson),0.00236,2.705,0.0068,Const Better (p<0.05)
+"GARCH(1,1) [skewt]",MSE (e^2),0.01668,1.756,0.0791,No sig. diff
+"GJR-GARCH(1,1) [skewt]",QLIKE (e^2),0.00606,1.362,0.1733,No sig. diff
+"GJR-GARCH(1,1) [skewt]",QLIKE (Parkinson),0.0029,0.967,0.3337,No sig. diff
+"GJR-GARCH(1,1) [skewt]",MSE (e^2),0.0286,1.44,0.1498,No sig. diff
+"EGARCH(1,1) [skewt]",QLIKE (e^2),0.00634,2.106,0.0352,Const Better (p<0.05)
+"EGARCH(1,1) [skewt]",QLIKE (Parkinson),0.00615,2.745,0.0061,Const Better (p<0.05)
+"EGARCH(1,1) [skewt]",MSE (e^2),0.00547,0.676,0.4989,No sig. diff
+"EGARCH(1,1) [t]",QLIKE (e^2),0.00588,1.897,0.0578,No sig. diff
+"EGARCH(1,1) [t]",QLIKE (Parkinson),0.00522,2.258,0.0239,Const Better (p<0.05)
+"EGARCH(1,1) [t]",MSE (e^2),0.00549,0.71,0.4775,No sig. diff

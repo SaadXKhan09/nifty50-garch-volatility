@@ -1,0 +1,9 @@
+Model,Expected,Breaches,Rate (%),Target (%),Kupiec LR,Kupiec p,Indep. p,Cond. Cov. p,CC Verdict,Avg ES (%),Actual Breach Mean,Pred ES on Breaches,Basel Zone
+"GARCH(1,1) [skewt] | Constant",8.3,8,0.96,1.0,0.014,0.9052,0.6937,0.9188,PASS,-2.754,-2.965,-2.832,Green
+"GARCH(1,1) [skewt] | AR1",8.3,9,1.08,1.0,0.051,0.8206,0.6575,0.8834,PASS,-2.753,-2.819,-2.73,Green
+"GJR-GARCH(1,1) [skewt] | Constant",8.3,6,0.72,1.0,0.735,0.3913,0.7679,0.663,PASS,-2.799,-3.086,-2.579,Green
+"GJR-GARCH(1,1) [skewt] | AR1",8.3,7,0.84,1.0,0.23,0.6315,0.7305,0.84,PASS,-2.805,-2.897,-2.519,Green
+"EGARCH(1,1) [skewt] | Constant",8.3,7,0.84,1.0,0.23,0.6315,0.7305,0.84,PASS,-2.785,-2.849,-2.34,Green
+"EGARCH(1,1) [skewt] | AR1",8.3,8,0.96,1.0,0.014,0.9052,0.6937,0.9188,PASS,-2.8,-2.713,-2.329,Green
+"EGARCH(1,1) [t] | Constant",8.3,9,1.08,1.0,0.051,0.8206,0.6575,0.8834,PASS,-2.603,-2.569,-2.125,Green
+"EGARCH(1,1) [t] | AR1",8.3,9,1.08,1.0,0.051,0.8206,0.6575,0.8834,PASS,-2.628,-2.569,-2.13,Green
