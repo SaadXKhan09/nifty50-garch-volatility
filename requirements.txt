@@ -2,6 +2,7 @@
 numpy==1.26.4
 pandas==2.2.3
 scipy==1.13.1
+pyarrow==19.0.1
 yfinance==0.2.65
 arch==7.2.0
 statsmodels==0.14.4
