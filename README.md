@@ -1,3 +1,8 @@
+
+#Live Dashboard
+https://nifty50-garch-volatility-9lefkzztaoxxyq9ylhvmvi.streamlit.app/
+
+
 # Financial Market Volatility Forecasting and Risk Analysis using GARCH Models
 
 A beginner-friendly, statistically rigorous time-series and machine learning portfolio project modeling daily volatility and downside risk of the **NIFTY 50 index (`^NSEI`, 2010–2026)**.
